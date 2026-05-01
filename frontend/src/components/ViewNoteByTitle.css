@@ -1,0 +1,112 @@
+/* ViewNoteByTitle.css */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  .view-note-container {
+    padding: 60px 20px;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ff7e5f, #feb47b); /* Similar gradient background */
+    color: #fff;
+    text-align: center;
+  }
+  
+  .view-note-container h2 {
+    font-size: 2.8rem;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+  }
+  
+  .view-note-container input {
+    padding: 12px 15px;
+    width: 75%;
+    font-size: 1.2em;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    transition: border-color 0.3s ease;
+  }
+  
+  .view-note-container input:focus {
+    border-color: #3b82f6;
+    outline: none;
+  }
+  
+  .view-note-container button {
+    padding: 12px 20px;
+    font-size: 1.1em;
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .view-note-container button:hover {
+    background-color: #2563eb;
+  }
+  
+  .view-note-container .note-title {
+    font-size: 1.6em;
+    font-weight: bold;
+    color: #fff;
+    margin-top: 20px;
+  }
+  
+  .view-note-container .note-content {
+    font-size: 1.3em;
+    color: #fff;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    margin-top: 15px;
+  }
+  
+  .view-note-container .note-card {
+    background-color: #fff;
+    color: #ff7e5f;
+    padding: 20px;
+    border-radius: 18px;
+    width: 80%;
+    max-width: 500px;
+    margin: 20px auto;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25);
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .view-note-container .note-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.3);
+  }
+  
+  .view-note-container .note-card h3 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+  }
+  
+  .view-note-container .note-card p {
+    font-size: 1.1rem;
+    line-height: 1.5;
+    margin-bottom: 0;
+  }
+  
+  .view-note-container .note-card hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 15px 0 0 0;
+  }
+  
+  @media (max-width: 768px) {
+    .view-note-container h2 {
+      font-size: 2rem;
+    }
+  
+    .view-note-container .note-card {
+      width: 90%;
+    }
+  }
+  
